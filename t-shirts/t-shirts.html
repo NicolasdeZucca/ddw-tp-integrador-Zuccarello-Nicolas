@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="t-shirts.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=BBH+Sans+Bogle&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="shortcut icon" href="./imgs/icons/icon-logo-peakDesign.webp" type="image/x-icon">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <link rel="shortcut icon" href="./imgs/Icons/icon-logo-peakDesign.webp" type="image/x-icon">
+    <title>Peak Design | T-shirts</title>
+</head>
+<body>
+    <header class="header-style-row">
+
+        <div id="contact-overlay" class="contact-overlay"></div>
+
+        <!-- modal contact form-->
+        <div id="contact-container" class="contact-container">
+            <form class="contact-form" id="form">
+                <h3>Contact</h3>
+
+                <label>Name</label>
+                <input type="text" id="name" required placeholder="Your name">
+
+                <label>Email</label>
+                <input type="email" id="email" required placeholder="example@example.com">
+
+                <label>Message</label>
+                <textarea rows="4" id="txt-area-msg" required placeholder="Your message"></textarea>
+
+                <p id="show-msg"></p>
+
+                <button type="submit" class="btn-submit">Send</button>
+            </form>
+        </div>
+
+        <a id="logo" href="../index.html">
+            <svg fill="none" height="40" viewBox="0 0 86 40" width="86" xmlns="http://www.w3.org/2000/svg"><path d="M84.291 14.9011H77.2765L64.4069 23.7127L51.4214 14.7852L35.0156 26.0895L51.4794 37.4518L84.291 14.9011ZM51.5374 32.5823L42.0301 26.0895L51.4214 19.6547L60.8707 26.2054L51.5374 32.5823Z" fill="currentcolor"></path><path d="M50.2031 13.9137L33.6814 2.60938L0.927734 25.1601H7.94223L20.8118 16.2905L33.7973 25.2181L50.2031 13.9137ZM33.6814 7.42097L43.1886 13.9137L33.7973 20.4065L24.2901 13.9137L33.6814 7.42097Z" fill="currentcolor"></path></svg>
+        </a>
+        <nav>
+            <ul id="div-navigation" class="ps-0">
+                <li><a href="../bags/bags.html" rel="noopener noreferrer" class="link-nav-menu">Bags</a></li>
+                <li><a href="./t-shirts.html" rel="noopener noreferrer" class="link-nav-menu">Shirts</a></li>
+                <li><a href="../shoes/shoes.html" rel="noopener noreferrer" class="link-nav-menu">Shoes</a></li>
+                <li><a href="#Contact" id="contactForm" rel="noopener noreferrer" class="link-nav-menu">Contact</a></li>
+            </ul>
+                
+            <div id="search-bar">
+                <svg class="_icon_rlv6z_1 _icon_10pee_102 _start_10pee_105" height="24" viewBox="0 0 48 48" width="24" xmlns="http://www.w3.org/2000/svg"><path d="M42.6027 40.4802L33.2146 31.0939C35.9356 27.8271 37.2925 23.6371 37.0029 19.3953C36.7133 15.1536 34.7995 11.1868 31.6597 8.32014C28.5199 5.45348 24.3958 3.90767 20.1453 4.00427C15.8948 4.10087 11.8451 5.83244 8.83878 8.83878C5.83244 11.8451 4.10087 15.8948 4.00427 20.1453C3.90767 24.3958 5.45348 28.5199 8.32014 31.6597C11.1868 34.7995 15.1536 36.7133 19.3953 37.0029C23.6371 37.2925 27.8271 35.9356 31.0939 33.2146L40.4802 42.6027C40.6196 42.7421 40.785 42.8526 40.9671 42.928C41.1492 43.0035 41.3444 43.0423 41.5414 43.0423C41.7385 43.0423 41.9337 43.0035 42.1158 42.928C42.2979 42.8526 42.4633 42.7421 42.6027 42.6027C42.7421 42.4633 42.8526 42.2979 42.928 42.1158C43.0035 41.9337 43.0423 41.7385 43.0423 41.5414C43.0423 41.3444 43.0035 41.1492 42.928 40.9671C42.8526 40.785 42.7421 40.6196 42.6027 40.4802ZM7.04144 20.5414C7.04144 17.8714 7.83321 15.2613 9.3166 13.0412C10.8 10.8212 12.9084 9.09085 15.3752 8.06907C17.842 7.04729 20.5564 6.77994 23.1752 7.30084C25.7939 7.82174 28.1994 9.10749 30.0874 10.9955C31.9754 12.8835 33.2611 15.289 33.782 17.9077C34.3029 20.5265 34.0356 23.2409 33.0138 25.7077C31.992 28.1745 30.2617 30.2829 28.0416 31.7663C25.8216 33.2497 23.2115 34.0414 20.5414 34.0414C16.9622 34.0375 13.5308 32.6139 10.9999 30.083C8.46901 27.5521 7.04541 24.1206 7.04144 20.5414Z" fill="currentcolor"></path></svg>
+                <input id="search-input" name="seaching-bar" type="text" placeholder="Search for...">
+            </div>
+            <div id="div-icons">
+                <ul class="mb-0 ps-0">
+                    <li>
+                        <button class="icon-frame"><div ><svg height="24" viewBox="0 0 48 48" width="24" xmlns="http://www.w3.org/2000/svg"><path clip-rule="evenodd" d="M9.28297 31.2824C11.0646 29.5009 13.481 28.5 16.0005 28.5H32.0005C34.52 28.5 36.9365 29.5009 38.718 31.2824C40.4996 33.064 41.5005 35.4805 41.5005 38V43.5H38.5005V38C38.5005 36.2761 37.8156 34.6228 36.5966 33.4038C35.3777 32.1849 33.7244 31.5 32.0005 31.5H16.0005C14.2767 31.5 12.6233 32.1848 11.4043 33.4037C11.4043 33.4038 11.4043 33.4037 11.4043 33.4037M11.4043 33.4037C10.1853 34.6227 9.50049 36.2761 9.50049 38V43.5H6.50049V38C6.50049 35.4805 7.50141 33.064 9.28297 31.2824" fill="currentcolor" fill-rule="evenodd"></path><path clip-rule="evenodd" d="M14.5005 14C14.5005 8.75329 18.7538 4.5 24.0005 4.5C29.2472 4.5 33.5005 8.75329 33.5005 14C33.5005 19.2467 29.2472 23.5 24.0005 23.5C18.7538 23.5 14.5005 19.2467 14.5005 14ZM24.0005 7.5C20.4106 7.5 17.5005 10.4101 17.5005 14C17.5005 17.5899 20.4106 20.5 24.0005 20.5C27.5904 20.5 30.5005 17.5899 30.5005 14C30.5005 10.4101 27.5904 7.5 24.0005 7.5Z" fill="currentcolor" fill-rule="evenodd"></path></svg></div>
+                        </button>
+                    </li>
+                    <li>
+                        <button id="carrito" class="icon-frame "><div ><svg height="24" viewBox="0 0 48 48" width="24" xmlns="http://www.w3.org/2000/svg"><path d="M16.2445 30.1224C13.3534 30.1224 10.9724 32.5034 10.9724 35.3945C10.9724 38.2857 13.3534 40.6667 16.2445 40.6667C19.1357 40.6667 21.5166 38.2857 21.5166 35.3945C21.5166 32.5034 19.1357 30.1224 16.2445 30.1224ZM16.2445 38.1156C14.7139 38.1156 13.5234 36.9252 13.5234 35.3945C13.5234 33.8639 14.7139 32.6735 16.2445 32.6735C17.7751 32.6735 18.9656 33.8639 18.9656 35.3945C18.9656 36.9252 17.7751 38.1156 16.2445 38.1156Z" fill="currentcolor"></path><path d="M33.4221 30.1224C30.5309 30.1224 28.15 32.5034 28.15 35.3945C28.15 38.2857 30.5309 40.6667 33.4221 40.6667C36.3133 40.6667 38.6942 38.2857 38.6942 35.3945C38.6942 32.5034 36.3133 30.1224 33.4221 30.1224ZM33.4221 38.1156C31.8915 38.1156 30.701 36.9252 30.701 35.3945C30.701 33.8639 31.8915 32.6735 33.4221 32.6735C34.9527 32.6735 36.1432 33.8639 36.1432 35.3945C36.1432 36.9252 34.9527 38.1156 33.4221 38.1156Z" fill="currentcolor"></path><path d="M10.6327 7.33337H5.36054C4.5102 7.33337 4 7.84358 4 8.52385C4 9.20412 4.5102 9.88439 5.36054 9.88439H11.1429L14.2041 27.7415H33.7619L43.1156 7.33337H17.6054H10.6327ZM32.0612 25.1905H16.2449L13.5238 9.88439H17.6054H39.2041L32.0612 25.1905Z" fill="currentcolor"></path></svg></div>
+                        </button>
+                    </li>
+                    <div id="cart-overlay" class="contact-overlay"></div>
+
+                    <!-- Modal del carrito -->
+                    <div id="cart-container" class="cart-container">
+                        <div class="cart-content">
+                            <h3>Cart</h3>
+
+                            <p>Your cart is empty.</p>
+                            <a id="btn-cart-reference" href="#Best-sellers">Show best sellers</a>
+
+                            <button class="btn-close-cart">Close</button>
+                        </div>
+                    </div>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main id="main-content">
+        <section id="hero">
+            <div id="hero-content">
+                <h1 id="title">T-shirts</h1>
+                <h3>Beautiful, thoughtfully-designed t-shirts for all</h3>
+            </div>
+        </section>
+
+        <div class="products container">
+            <div class="row">
+                <div class="col-lg">
+                    <div class="card" id="news">
+                        <img src="" alt="">
+                        <div class="card-body">
+                            <h5 class="card-title">Now vegan</h5>
+                            <p class="card-text">Clothing that does not use animal-derived materials such as leather or wool.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg">
+                    <div class="card">
+                        <img src="./imgs/T-shirts/Zara-model1.avif" alt="">
+                        <div class="card-body">
+                            <h5 class="card-title">Camisa blanca casica</h5>
+                            <span> Camisa Zara %100 lino </span>
+                            <a href=""><div class="icon-frame"><svg height="24" viewBox="0 0 48 48" width="24" xmlns="http://www.w3.org/2000/svg"><path d="M16.2445 30.1224C13.3534 30.1224 10.9724 32.5034 10.9724 35.3945C10.9724 38.2857 13.3534 40.6667 16.2445 40.6667C19.1357 40.6667 21.5166 38.2857 21.5166 35.3945C21.5166 32.5034 19.1357 30.1224 16.2445 30.1224ZM16.2445 38.1156C14.7139 38.1156 13.5234 36.9252 13.5234 35.3945C13.5234 33.8639 14.7139 32.6735 16.2445 32.6735C17.7751 32.6735 18.9656 33.8639 18.9656 35.3945C18.9656 36.9252 17.7751 38.1156 16.2445 38.1156Z" fill="currentcolor"></path><path d="M33.4221 30.1224C30.5309 30.1224 28.15 32.5034 28.15 35.3945C28.15 38.2857 30.5309 40.6667 33.4221 40.6667C36.3133 40.6667 38.6942 38.2857 38.6942 35.3945C38.6942 32.5034 36.3133 30.1224 33.4221 30.1224ZM33.4221 38.1156C31.8915 38.1156 30.701 36.9252 30.701 35.3945C30.701 33.8639 31.8915 32.6735 33.4221 32.6735C34.9527 32.6735 36.1432 33.8639 36.1432 35.3945C36.1432 36.9252 34.9527 38.1156 33.4221 38.1156Z" fill="currentcolor"></path><path d="M10.6327 7.33337H5.36054C4.5102 7.33337 4 7.84358 4 8.52385C4 9.20412 4.5102 9.88439 5.36054 9.88439H11.1429L14.2041 27.7415H33.7619L43.1156 7.33337H17.6054H10.6327ZM32.0612 25.1905H16.2449L13.5238 9.88439H17.6054H39.2041L32.0612 25.1905Z" fill="currentcolor"></path></svg></div>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg">
+                    <div class="card">
+                        <img src="./imgs/T-shirts/Zara-azul.avif" alt="">
+                        <div class="card-body">
+                            <h5 class="card-title">Camisa azul</h5>
+                            <span>60.000 ARS</span>
+                            <a href=""><div class="icon-frame"><svg height="24" viewBox="0 0 48 48" width="24" xmlns="http://www.w3.org/2000/svg"><path d="M16.2445 30.1224C13.3534 30.1224 10.9724 32.5034 10.9724 35.3945C10.9724 38.2857 13.3534 40.6667 16.2445 40.6667C19.1357 40.6667 21.5166 38.2857 21.5166 35.3945C21.5166 32.5034 19.1357 30.1224 16.2445 30.1224ZM16.2445 38.1156C14.7139 38.1156 13.5234 36.9252 13.5234 35.3945C13.5234 33.8639 14.7139 32.6735 16.2445 32.6735C17.7751 32.6735 18.9656 33.8639 18.9656 35.3945C18.9656 36.9252 17.7751 38.1156 16.2445 38.1156Z" fill="currentcolor"></path><path d="M33.4221 30.1224C30.5309 30.1224 28.15 32.5034 28.15 35.3945C28.15 38.2857 30.5309 40.6667 33.4221 40.6667C36.3133 40.6667 38.6942 38.2857 38.6942 35.3945C38.6942 32.5034 36.3133 30.1224 33.4221 30.1224ZM33.4221 38.1156C31.8915 38.1156 30.701 36.9252 30.701 35.3945C30.701 33.8639 31.8915 32.6735 33.4221 32.6735C34.9527 32.6735 36.1432 33.8639 36.1432 35.3945C36.1432 36.9252 34.9527 38.1156 33.4221 38.1156Z" fill="currentcolor"></path><path d="M10.6327 7.33337H5.36054C4.5102 7.33337 4 7.84358 4 8.52385C4 9.20412 4.5102 9.88439 5.36054 9.88439H11.1429L14.2041 27.7415H33.7619L43.1156 7.33337H17.6054H10.6327ZM32.0612 25.1905H16.2449L13.5238 9.88439H17.6054H39.2041L32.0612 25.1905Z" fill="currentcolor"></path></svg></div>
+                        </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg">
+                    <div class="card">
+                        <img src="./imgs/T-shirts/Zara-beige.avif" alt="">
+                        <div class="card-body">
+                            <h5 class="card-title">Camisa beige</h5>
+                            <span>60.000 ARS</span>
+                            <a href=""><div class="icon-frame"><svg height="24" viewBox="0 0 48 48" width="24" xmlns="http://www.w3.org/2000/svg"><path d="M16.2445 30.1224C13.3534 30.1224 10.9724 32.5034 10.9724 35.3945C10.9724 38.2857 13.3534 40.6667 16.2445 40.6667C19.1357 40.6667 21.5166 38.2857 21.5166 35.3945C21.5166 32.5034 19.1357 30.1224 16.2445 30.1224ZM16.2445 38.1156C14.7139 38.1156 13.5234 36.9252 13.5234 35.3945C13.5234 33.8639 14.7139 32.6735 16.2445 32.6735C17.7751 32.6735 18.9656 33.8639 18.9656 35.3945C18.9656 36.9252 17.7751 38.1156 16.2445 38.1156Z" fill="currentcolor"></path><path d="M33.4221 30.1224C30.5309 30.1224 28.15 32.5034 28.15 35.3945C28.15 38.2857 30.5309 40.6667 33.4221 40.6667C36.3133 40.6667 38.6942 38.2857 38.6942 35.3945C38.6942 32.5034 36.3133 30.1224 33.4221 30.1224ZM33.4221 38.1156C31.8915 38.1156 30.701 36.9252 30.701 35.3945C30.701 33.8639 31.8915 32.6735 33.4221 32.6735C34.9527 32.6735 36.1432 33.8639 36.1432 35.3945C36.1432 36.9252 34.9527 38.1156 33.4221 38.1156Z" fill="currentcolor"></path><path d="M10.6327 7.33337H5.36054C4.5102 7.33337 4 7.84358 4 8.52385C4 9.20412 4.5102 9.88439 5.36054 9.88439H11.1429L14.2041 27.7415H33.7619L43.1156 7.33337H17.6054H10.6327ZM32.0612 25.1905H16.2449L13.5238 9.88439H17.6054H39.2041L32.0612 25.1905Z" fill="currentcolor"></path></svg></div>
+                        </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg">
+                    <div class="card">
+                        <img src="./imgs/T-shirts/Zara-blanca.avif" alt="">
+                        <div class="card-body">
+                            <h5 class="card-title">Camisa blanca</h5>
+                            <span>60.000 ARS</span>
+                            <a href=""><div class="icon-frame"><svg height="24" viewBox="0 0 48 48" width="24" xmlns="http://www.w3.org/2000/svg"><path d="M16.2445 30.1224C13.3534 30.1224 10.9724 32.5034 10.9724 35.3945C10.9724 38.2857 13.3534 40.6667 16.2445 40.6667C19.1357 40.6667 21.5166 38.2857 21.5166 35.3945C21.5166 32.5034 19.1357 30.1224 16.2445 30.1224ZM16.2445 38.1156C14.7139 38.1156 13.5234 36.9252 13.5234 35.3945C13.5234 33.8639 14.7139 32.6735 16.2445 32.6735C17.7751 32.6735 18.9656 33.8639 18.9656 35.3945C18.9656 36.9252 17.7751 38.1156 16.2445 38.1156Z" fill="currentcolor"></path><path d="M33.4221 30.1224C30.5309 30.1224 28.15 32.5034 28.15 35.3945C28.15 38.2857 30.5309 40.6667 33.4221 40.6667C36.3133 40.6667 38.6942 38.2857 38.6942 35.3945C38.6942 32.5034 36.3133 30.1224 33.4221 30.1224ZM33.4221 38.1156C31.8915 38.1156 30.701 36.9252 30.701 35.3945C30.701 33.8639 31.8915 32.6735 33.4221 32.6735C34.9527 32.6735 36.1432 33.8639 36.1432 35.3945C36.1432 36.9252 34.9527 38.1156 33.4221 38.1156Z" fill="currentcolor"></path><path d="M10.6327 7.33337H5.36054C4.5102 7.33337 4 7.84358 4 8.52385C4 9.20412 4.5102 9.88439 5.36054 9.88439H11.1429L14.2041 27.7415H33.7619L43.1156 7.33337H17.6054H10.6327ZM32.0612 25.1905H16.2449L13.5238 9.88439H17.6054H39.2041L32.0612 25.1905Z" fill="currentcolor"></path></svg></div>
+                        </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <br>
+            <div class="row">
+                <div class="col-lg">
+                    <div class="card">
+                        <img src="./imgs/T-shirts/Zara-model2.jpg" alt="">
+                        <div class="card-body">
+                            <h5 class="card-title">Camisas estampadas</h5>
+                            <span>129.000 ARS </span>
+                            <a href=""><div class="icon-frame"><svg height="24" viewBox="0 0 48 48" width="24" xmlns="http://www.w3.org/2000/svg"><path d="M16.2445 30.1224C13.3534 30.1224 10.9724 32.5034 10.9724 35.3945C10.9724 38.2857 13.3534 40.6667 16.2445 40.6667C19.1357 40.6667 21.5166 38.2857 21.5166 35.3945C21.5166 32.5034 19.1357 30.1224 16.2445 30.1224ZM16.2445 38.1156C14.7139 38.1156 13.5234 36.9252 13.5234 35.3945C13.5234 33.8639 14.7139 32.6735 16.2445 32.6735C17.7751 32.6735 18.9656 33.8639 18.9656 35.3945C18.9656 36.9252 17.7751 38.1156 16.2445 38.1156Z" fill="currentcolor"></path><path d="M33.4221 30.1224C30.5309 30.1224 28.15 32.5034 28.15 35.3945C28.15 38.2857 30.5309 40.6667 33.4221 40.6667C36.3133 40.6667 38.6942 38.2857 38.6942 35.3945C38.6942 32.5034 36.3133 30.1224 33.4221 30.1224ZM33.4221 38.1156C31.8915 38.1156 30.701 36.9252 30.701 35.3945C30.701 33.8639 31.8915 32.6735 33.4221 32.6735C34.9527 32.6735 36.1432 33.8639 36.1432 35.3945C36.1432 36.9252 34.9527 38.1156 33.4221 38.1156Z" fill="currentcolor"></path><path d="M10.6327 7.33337H5.36054C4.5102 7.33337 4 7.84358 4 8.52385C4 9.20412 4.5102 9.88439 5.36054 9.88439H11.1429L14.2041 27.7415H33.7619L43.1156 7.33337H17.6054H10.6327ZM32.0612 25.1905H16.2449L13.5238 9.88439H17.6054H39.2041L32.0612 25.1905Z" fill="currentcolor"></path></svg></div>
+                        </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg">
+                    <div class="card">
+                        <img src="./imgs/T-shirts/zara-camisa-3.jpg" alt="">
+                        <div class="card-body">
+                            <h5 class="card-title">Camisa estapado Floral</h5>
+                            <span>129.000 ARS </span>
+                            <a href=""><div class="icon-frame"><svg height="24" viewBox="0 0 48 48" width="24" xmlns="http://www.w3.org/2000/svg"><path d="M16.2445 30.1224C13.3534 30.1224 10.9724 32.5034 10.9724 35.3945C10.9724 38.2857 13.3534 40.6667 16.2445 40.6667C19.1357 40.6667 21.5166 38.2857 21.5166 35.3945C21.5166 32.5034 19.1357 30.1224 16.2445 30.1224ZM16.2445 38.1156C14.7139 38.1156 13.5234 36.9252 13.5234 35.3945C13.5234 33.8639 14.7139 32.6735 16.2445 32.6735C17.7751 32.6735 18.9656 33.8639 18.9656 35.3945C18.9656 36.9252 17.7751 38.1156 16.2445 38.1156Z" fill="currentcolor"></path><path d="M33.4221 30.1224C30.5309 30.1224 28.15 32.5034 28.15 35.3945C28.15 38.2857 30.5309 40.6667 33.4221 40.6667C36.3133 40.6667 38.6942 38.2857 38.6942 35.3945C38.6942 32.5034 36.3133 30.1224 33.4221 30.1224ZM33.4221 38.1156C31.8915 38.1156 30.701 36.9252 30.701 35.3945C30.701 33.8639 31.8915 32.6735 33.4221 32.6735C34.9527 32.6735 36.1432 33.8639 36.1432 35.3945C36.1432 36.9252 34.9527 38.1156 33.4221 38.1156Z" fill="currentcolor"></path><path d="M10.6327 7.33337H5.36054C4.5102 7.33337 4 7.84358 4 8.52385C4 9.20412 4.5102 9.88439 5.36054 9.88439H11.1429L14.2041 27.7415H33.7619L43.1156 7.33337H17.6054H10.6327ZM32.0612 25.1905H16.2449L13.5238 9.88439H17.6054H39.2041L32.0612 25.1905Z" fill="currentcolor"></path></svg></div>
+                        </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg">
+                    <div class="card">
+                        <img src="./imgs/T-shirts/Zara-camisa-2.jpg" alt="">
+                        <div class="card-body">
+                            <h5 class="card-title">Camisa bordado contraste</h5>
+                            <span>165.000 ARS </span>
+                            <a href=""><div class="icon-frame"><svg height="24" viewBox="0 0 48 48" width="24" xmlns="http://www.w3.org/2000/svg"><path d="M16.2445 30.1224C13.3534 30.1224 10.9724 32.5034 10.9724 35.3945C10.9724 38.2857 13.3534 40.6667 16.2445 40.6667C19.1357 40.6667 21.5166 38.2857 21.5166 35.3945C21.5166 32.5034 19.1357 30.1224 16.2445 30.1224ZM16.2445 38.1156C14.7139 38.1156 13.5234 36.9252 13.5234 35.3945C13.5234 33.8639 14.7139 32.6735 16.2445 32.6735C17.7751 32.6735 18.9656 33.8639 18.9656 35.3945C18.9656 36.9252 17.7751 38.1156 16.2445 38.1156Z" fill="currentcolor"></path><path d="M33.4221 30.1224C30.5309 30.1224 28.15 32.5034 28.15 35.3945C28.15 38.2857 30.5309 40.6667 33.4221 40.6667C36.3133 40.6667 38.6942 38.2857 38.6942 35.3945C38.6942 32.5034 36.3133 30.1224 33.4221 30.1224ZM33.4221 38.1156C31.8915 38.1156 30.701 36.9252 30.701 35.3945C30.701 33.8639 31.8915 32.6735 33.4221 32.6735C34.9527 32.6735 36.1432 33.8639 36.1432 35.3945C36.1432 36.9252 34.9527 38.1156 33.4221 38.1156Z" fill="currentcolor"></path><path d="M10.6327 7.33337H5.36054C4.5102 7.33337 4 7.84358 4 8.52385C4 9.20412 4.5102 9.88439 5.36054 9.88439H11.1429L14.2041 27.7415H33.7619L43.1156 7.33337H17.6054H10.6327ZM32.0612 25.1905H16.2449L13.5238 9.88439H17.6054H39.2041L32.0612 25.1905Z" fill="currentcolor"></path></svg></div>
+                        </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg">
+                    <div class="card">
+                        <img src="./imgs/T-shirts/Zara-camisa-1.jpg" alt="">
+                        <div class="card-body">
+                            <h5 class="card-title">Camisa jacquard textura</h5>
+                            <span> 195.0000 ARS</span>
+                            <a href=""><div class="icon-frame"><svg height="24" viewBox="0 0 48 48" width="24" xmlns="http://www.w3.org/2000/svg"><path d="M16.2445 30.1224C13.3534 30.1224 10.9724 32.5034 10.9724 35.3945C10.9724 38.2857 13.3534 40.6667 16.2445 40.6667C19.1357 40.6667 21.5166 38.2857 21.5166 35.3945C21.5166 32.5034 19.1357 30.1224 16.2445 30.1224ZM16.2445 38.1156C14.7139 38.1156 13.5234 36.9252 13.5234 35.3945C13.5234 33.8639 14.7139 32.6735 16.2445 32.6735C17.7751 32.6735 18.9656 33.8639 18.9656 35.3945C18.9656 36.9252 17.7751 38.1156 16.2445 38.1156Z" fill="currentcolor"></path><path d="M33.4221 30.1224C30.5309 30.1224 28.15 32.5034 28.15 35.3945C28.15 38.2857 30.5309 40.6667 33.4221 40.6667C36.3133 40.6667 38.6942 38.2857 38.6942 35.3945C38.6942 32.5034 36.3133 30.1224 33.4221 30.1224ZM33.4221 38.1156C31.8915 38.1156 30.701 36.9252 30.701 35.3945C30.701 33.8639 31.8915 32.6735 33.4221 32.6735C34.9527 32.6735 36.1432 33.8639 36.1432 35.3945C36.1432 36.9252 34.9527 38.1156 33.4221 38.1156Z" fill="currentcolor"></path><path d="M10.6327 7.33337H5.36054C4.5102 7.33337 4 7.84358 4 8.52385C4 9.20412 4.5102 9.88439 5.36054 9.88439H11.1429L14.2041 27.7415H33.7619L43.1156 7.33337H17.6054H10.6327ZM32.0612 25.1905H16.2449L13.5238 9.88439H17.6054H39.2041L32.0612 25.1905Z" fill="currentcolor"></path></svg></div>
+                        </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg">
+                    <div class="card">
+                        <img src="./imgs/T-shirts/Zara-camisa-4.jpg" alt="">
+                        <div class="card-body">
+                            <h5 class="card-title">Camisa estampado floral</h5>
+                            <span>149.000 ARS </span>
+                            <a href=""><div class="icon-frame"><svg height="24" viewBox="0 0 48 48" width="24" xmlns="http://www.w3.org/2000/svg"><path d="M16.2445 30.1224C13.3534 30.1224 10.9724 32.5034 10.9724 35.3945C10.9724 38.2857 13.3534 40.6667 16.2445 40.6667C19.1357 40.6667 21.5166 38.2857 21.5166 35.3945C21.5166 32.5034 19.1357 30.1224 16.2445 30.1224ZM16.2445 38.1156C14.7139 38.1156 13.5234 36.9252 13.5234 35.3945C13.5234 33.8639 14.7139 32.6735 16.2445 32.6735C17.7751 32.6735 18.9656 33.8639 18.9656 35.3945C18.9656 36.9252 17.7751 38.1156 16.2445 38.1156Z" fill="currentcolor"></path><path d="M33.4221 30.1224C30.5309 30.1224 28.15 32.5034 28.15 35.3945C28.15 38.2857 30.5309 40.6667 33.4221 40.6667C36.3133 40.6667 38.6942 38.2857 38.6942 35.3945C38.6942 32.5034 36.3133 30.1224 33.4221 30.1224ZM33.4221 38.1156C31.8915 38.1156 30.701 36.9252 30.701 35.3945C30.701 33.8639 31.8915 32.6735 33.4221 32.6735C34.9527 32.6735 36.1432 33.8639 36.1432 35.3945C36.1432 36.9252 34.9527 38.1156 33.4221 38.1156Z" fill="currentcolor"></path><path d="M10.6327 7.33337H5.36054C4.5102 7.33337 4 7.84358 4 8.52385C4 9.20412 4.5102 9.88439 5.36054 9.88439H11.1429L14.2041 27.7415H33.7619L43.1156 7.33337H17.6054H10.6327ZM32.0612 25.1905H16.2449L13.5238 9.88439H17.6054H39.2041L32.0612 25.1905Z" fill="currentcolor"></path></svg></div>
+                        </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </main>
+
+    <footer id="contacto" class="footer">
+            <div class="footer-container">
+                <div>
+                    <p>&copy; Peak Design | All Rights Reserved</p>
+                    <div>
+                        <ul class="footer-links">
+                            <li><a id="instagram" class="social-media" href="#"><img src="./imgs/Icons/instagram.png" alt="instagram"> </a></li>
+                            <li><a id="facebook"  class="social-media" href="#"><img src="./imgs/Icons/facebook.png"  alt="facebook">  </a></li>
+                            <li><a id="youtube"   class="social-media" href="#"><img src="./imgs/Icons/youtube.png"   alt="youtube">   </a></li>
+                            <li><a id="tiktok"    class="social-media" href="#"><img src="./imgs/Icons/tik-tok.png"   alt="tik-tok">   </a></li>
+                            <li><a id="reddit"    class="social-media" href="#"><img src="./imgs/Icons/reddit.png"    alt="reddit">    </a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div>
+                    <ul class="footer-links">
+                        <li><a href="#">Terms of Use</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Accessibility</a></li>
+                    </ul>
+                </div>
+            </div>
+    </footer>
+
+        <script src="../javascript/carrito.js"></script>
+        <script src="../javascript/contactForm.js"></script>
+</body>
+</html>
